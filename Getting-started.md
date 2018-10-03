@@ -1,0 +1,4 @@
+- git add
+- yarn run ct
+- yarn run release
+- yarn run publish
